@@ -5,7 +5,7 @@ const links = [
   { name: 'Home', path: '/' },
   { name: 'Me', path: '/me' },
   { name: 'Blog', path: '/blog' },
-  { name: 'Highlights', path: '/highlights' },
+  { name: 'Achievements', path: '/achievements' },
   { name: 'Talks', path: '/talks' },
   { name: 'Projects', path: '/projects' },
   { name: 'Contact', path: '/contact' },
